@@ -1,0 +1,237 @@
+.applicationFormPage {
+  display: grid;
+  gap: 22px;
+}
+
+.applicationFormPage__header,
+.applicationFormPage__form {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--dark);
+  box-shadow: var(--shadow);
+}
+
+.applicationFormPage__header {
+  padding: clamp(22px, 3vw, 32px);
+}
+
+.applicationFormPage__header span {
+  color: var(--yellow);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.applicationFormPage__header h2 {
+  margin: 8px 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.applicationFormPage__header p {
+  margin: 0;
+  color: var(--gray);
+}
+
+.applicationFormPage__form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: clamp(20px, 3vw, 30px);
+}
+
+.applicationFormPage__full,
+.applicationFormPage__documents,
+.applicationFormPage__error,
+.applicationFormPage__success,
+.applicationFormPage__actions {
+  grid-column: 1 / -1;
+}
+
+.applicationFormPage__form label {
+  display: grid;
+  gap: 8px;
+}
+
+.applicationFormPage__form label span {
+  color: rgba(255, 255, 255, 0.82);
+  font-weight: 800;
+}
+
+.applicationFormPage__form input,
+.applicationFormPage__form textarea,
+.applicationFormPage__form select {
+  width: 100%;
+  padding-inline: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  outline: none;
+  background: #0c0c0c;
+  color: #fff;
+}
+
+.applicationFormPage__form input,
+.applicationFormPage__form select {
+  min-height: 52px;
+}
+
+.applicationFormPage__form textarea {
+  min-height: 140px;
+  padding-block-start: 14px;
+  resize: vertical;
+}
+
+.applicationFormPage__form input:focus,
+.applicationFormPage__form textarea:focus,
+.applicationFormPage__form select:focus {
+  border-color: rgba(245, 189, 24, 0.85);
+  box-shadow: 0 0 0 4px rgba(245, 189, 24, 0.12);
+}
+
+.applicationFormPage__form input[aria-invalid="true"],
+.applicationFormPage__form textarea[aria-invalid="true"] {
+  border-color: #ff6b6b;
+}
+
+.applicationFormPage__form small,
+.applicationFormPage__error {
+  color: #ffc4c4;
+}
+
+.applicationFormPage__documents {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: #101010;
+}
+
+.applicationFormPage__documentsHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.applicationFormPage__documentsHeader span {
+  color: var(--yellow);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.applicationFormPage__documentsHeader p {
+  margin: 6px 0 0;
+  color: var(--gray);
+  line-height: 1.55;
+}
+
+.applicationFormPage__documentsHeader button,
+.applicationFormPage__documentRow button {
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid rgba(245, 189, 24, 0.38);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--yellow);
+  font-weight: 900;
+}
+
+.applicationFormPage__documentRows {
+  display: grid;
+  gap: 12px;
+}
+
+.applicationFormPage__documentRow {
+  display: grid;
+  grid-template-columns: minmax(170px, 1fr) minmax(190px, 1fr) minmax(160px, 0.8fr) auto;
+  gap: 12px;
+  align-items: end;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.applicationFormPage__documentMeta {
+  display: grid;
+  gap: 6px;
+  min-height: 52px;
+  align-content: center;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  background: #0c0c0c;
+}
+
+.applicationFormPage__documentMeta strong {
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.9rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.applicationFormPage__documentMeta span {
+  color: var(--yellow);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.applicationFormPage__error,
+.applicationFormPage__success {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.applicationFormPage__error {
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  background: rgba(255, 107, 107, 0.09);
+}
+
+.applicationFormPage__success {
+  border: 1px solid rgba(245, 189, 24, 0.36);
+  background: rgba(245, 189, 24, 0.1);
+  color: var(--success);
+}
+
+.applicationFormPage__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.applicationFormPage__actions button {
+  min-height: 50px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+}
+
+.applicationFormPage__actions button:first-child {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+@media (max-width: 760px) {
+  .applicationFormPage__form {
+    grid-template-columns: 1fr;
+  }
+
+  .applicationFormPage__documentsHeader,
+  .applicationFormPage__actions {
+    flex-direction: column;
+  }
+
+  .applicationFormPage__documentRow {
+    grid-template-columns: 1fr;
+  }
+
+  .applicationFormPage__documentsHeader button,
+  .applicationFormPage__actions button {
+    width: 100%;
+  }
+}

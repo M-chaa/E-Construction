@@ -1,0 +1,129 @@
+<!-- Official-style Arabic building permit template for JasperReports 7.0.6. -->
+<jasperReport name="building_permit_report_ar" language="java" pageWidth="595" pageHeight="842" columnWidth="523" leftMargin="36" rightMargin="36" topMargin="36" bottomMargin="36" uuid="f4c3ab21-95ad-4ecb-9c6c-c363697ab8b4">
+	<parameter name="APPLICATION_REFERENCE" class="java.lang.String"/>
+	<parameter name="CITIZEN_NAME" class="java.lang.String"/>
+	<parameter name="CITIZEN_EMAIL" class="java.lang.String"/>
+	<parameter name="MUNICIPALITY" class="java.lang.String"/>
+	<parameter name="LAND_ADDRESS" class="java.lang.String"/>
+	<parameter name="LAND_AREA" class="java.lang.String"/>
+	<parameter name="WORK_TYPE" class="java.lang.String"/>
+	<parameter name="PROJECT_DESCRIPTION" class="java.lang.String"/>
+	<parameter name="SUBMISSION_DATE" class="java.lang.String"/>
+	<parameter name="APPROVAL_DATE" class="java.lang.String"/>
+	<parameter name="STATUS" class="java.lang.String"/>
+	<parameter name="GENERATED_AT" class="java.lang.String"/>
+	<parameter name="LAND_AREA_DISPLAY" class="java.lang.String"/>
+	<parameter name="CREATED_AT_DISPLAY" class="java.lang.String"/>
+	<parameter name="APPROVED_AT_DISPLAY" class="java.lang.String"/>
+	<parameter name="GENERATED_AT_DISPLAY" class="java.lang.String"/>
+	<parameter name="DECISION_DISPLAY" class="java.lang.String"/>
+	<title height="205">
+		<element kind="rectangle" uuid="886e2eb5-8ea4-4129-b004-a92360af867a" x="451" y="0" width="72" height="72" forecolor="#777777"/>
+		<element kind="staticText" uuid="51e20fb6-fdfa-44af-8143-853528dcb06f" x="0" y="0" width="433" height="22" fontName="DejaVu Sans" fontSize="12.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[الجمهورية التونسية]]></text>
+		</element>
+		<element kind="staticText" uuid="e91e7660-a9f9-4e64-a99c-01d2657cf62f" x="0" y="24" width="433" height="20" fontName="DejaVu Sans" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[وزارة الداخلية]]></text>
+		</element>
+		<element kind="textField" uuid="a75101a1-8128-4906-854c-747fc3224672" x="0" y="46" width="433" height="22" fontName="DejaVu Sans" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA["بلدية " + $P{MUNICIPALITY}]]></expression>
+		</element>
+		<element kind="line" uuid="6c2dd802-5148-4129-8101-5dac3668143b" x="0" y="88" width="523" height="1"/>
+		<element kind="staticText" uuid="9f164358-2b91-4faf-8af2-c1732bfa205c" x="0" y="105" width="523" height="34" fontName="DejaVu Sans" fontSize="22.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[رخصة بناء]]></text>
+		</element>
+		<element kind="staticText" uuid="0b3de6e5-7889-41d5-8886-893f57c2fa02" x="45" y="146" width="433" height="42" fontName="DejaVu Sans" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[يسلّم رئيس البلدية هذه الرخصة بعد دراسة الملف والموافقة عليه]]></text>
+		</element>
+		<element kind="line" uuid="3268d682-fef5-4ac6-b088-b66188ff3404" x="0" y="201" width="523" height="1"/>
+	</title>
+	<detail>
+		<band height="500">
+			<element kind="rectangle" uuid="889623ef-3af2-42b4-b91c-cc890e738298" x="0" y="0" width="523" height="28" forecolor="#555555"/>
+			<element kind="staticText" uuid="f83e0fd5-f1fc-409e-a996-f4ee9c617861" x="12" y="3" width="499" height="22" fontName="DejaVu Sans" fontSize="11.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[بيانات الطلب]]></text>
+			</element>
+			<element kind="textField" uuid="539c2b99-130b-4a3f-a427-0d37b485f282" x="10" y="42" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{APPLICATION_REFERENCE}]]></expression>
+			</element>
+			<element kind="staticText" uuid="9dbc004b-6a0e-41ac-be35-dc3f18d36af7" x="328" y="42" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[مرجع الطلب]]></text>
+			</element>
+			<element kind="textField" uuid="b3361534-118c-473a-a110-77bc0d55be7b" x="10" y="72" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$P{CITIZEN_NAME}]]></expression>
+			</element>
+			<element kind="staticText" uuid="f2caf373-a1f0-465f-a1cb-ce2d136c19e0" x="328" y="72" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[المواطن]]></text>
+			</element>
+			<element kind="textField" uuid="a16f807c-62da-4173-8ebf-3ae1ef777745" x="10" y="102" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{CITIZEN_EMAIL}]]></expression>
+			</element>
+			<element kind="staticText" uuid="7f8a06f4-e8c9-462e-af06-609a4bc4faaf" x="328" y="102" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[البريد الإلكتروني]]></text>
+			</element>
+			<element kind="textField" uuid="b2935350-7744-4bb6-9419-44e2423e277e" x="10" y="132" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$P{MUNICIPALITY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="42ba8aae-b395-4d16-b6ac-c8e337802e8b" x="328" y="132" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[البلدية]]></text>
+			</element>
+			<element kind="textField" uuid="350cb881-bfbd-4172-b51e-f58939349e9e" x="10" y="162" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$P{LAND_ADDRESS}]]></expression>
+			</element>
+			<element kind="staticText" uuid="27f31264-c52c-46ee-aabf-c097a74bb957" x="328" y="162" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[عنوان الأرض]]></text>
+			</element>
+			<element kind="textField" uuid="bb75f8d9-1d41-4313-b3b8-54518132b32a" x="10" y="192" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{LAND_AREA_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="f01c0a8e-845b-4995-ab15-ee9e835bf369" x="328" y="192" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[مساحة الأرض]]></text>
+			</element>
+			<element kind="textField" uuid="6d5b60d8-dd20-43a2-b7b9-2605a1eb33e2" x="10" y="222" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$P{WORK_TYPE}]]></expression>
+			</element>
+			<element kind="staticText" uuid="8ea2c6ae-bce9-4128-abbd-2b25da66bbab" x="328" y="222" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[نوع الأشغال]]></text>
+			</element>
+			<element kind="textField" uuid="02eaad41-e8f0-4d7f-a7c6-6ee2b334a191" x="10" y="252" width="280" height="54" fontName="DejaVu Sans" hTextAlign="Right" vTextAlign="Top" textAdjust="StretchHeight">
+				<expression><![CDATA[$P{PROJECT_DESCRIPTION}]]></expression>
+			</element>
+			<element kind="staticText" uuid="eec1389f-e800-4bdb-a2d6-906b9742c401" x="328" y="252" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[وصف المشروع]]></text>
+			</element>
+			<element kind="textField" uuid="7d8554cf-49da-4dd6-b374-b88b753d7803" x="10" y="320" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{CREATED_AT_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="4079bd01-7bbb-42e7-bca4-a9db6d766289" x="328" y="320" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[تاريخ الإنشاء]]></text>
+			</element>
+			<element kind="textField" uuid="40d4a72f-56d4-43e1-991b-f98ae5300c63" x="10" y="350" width="280" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{APPROVED_AT_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="534fb55d-c96f-41af-9ee1-1385b3513e22" x="328" y="350" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[تاريخ الموافقة]]></text>
+			</element>
+			<element kind="textField" uuid="d983734f-75e4-4b03-a27b-7927d3980428" x="10" y="380" width="280" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$P{DECISION_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="34629520-3492-4911-bf33-a7a55b12c086" x="328" y="380" width="185" height="22" fontName="DejaVu Sans" bold="true" hTextAlign="Right" vTextAlign="Middle">
+				<text><![CDATA[القرار]]></text>
+			</element>
+			<element kind="line" uuid="d22e4a6f-f25f-43f2-842f-9b440a27f1c6" x="0" y="420" width="523" height="1"/>
+			<element kind="staticText" uuid="05c293fd-0fd2-43a2-831b-f1198af667ad" x="0" y="438" width="235" height="24" fontName="DejaVu Sans" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[الختم الإداري]]></text>
+			</element>
+			<element kind="staticText" uuid="b55ecb79-0bb8-43d9-a962-32565dac0de5" x="288" y="438" width="235" height="24" fontName="DejaVu Sans" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[إمضاء الكاتب العام]]></text>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="30">
+		<element kind="textField" uuid="d8510d9e-fec1-43be-8c8e-79f471d3fd17" x="280" y="5" width="243" height="18" fontName="DejaVu Sans" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["تم إنشاء هذه الوثيقة آليًا بتاريخ"]]></expression>
+		</element>
+		<element kind="textField" uuid="d20fb512-b086-440b-8683-6d2785203274" x="0" y="5" width="270" height="18" fontName="DejaVu Sans" fontSize="8.0" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$P{GENERATED_AT_DISPLAY}]]></expression>
+		</element>
+	</pageFooter>
+</jasperReport>

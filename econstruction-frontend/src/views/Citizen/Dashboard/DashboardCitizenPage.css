@@ -1,0 +1,66 @@
+.dashboardCitizen {
+  display: grid;
+  gap: 22px;
+}
+
+.dashboardCitizen__hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-end;
+  min-height: 250px;
+  padding: clamp(24px, 4vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(12, 12, 12, 0.18), rgba(12, 12, 12, 0.88)),
+    url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1500&q=80")
+      center / cover;
+}
+
+.dashboardCitizen__hero span {
+  color: var(--yellow);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.dashboardCitizen__hero h2 {
+  margin: 10px 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.dashboardCitizen__hero p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.7;
+}
+
+.dashboardCitizen__hero a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+}
+
+.dashboardCitizen__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .dashboardCitizen__hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboardCitizen__stats {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,126 @@
+<!-- Official-style French building permit template for JasperReports 7.0.6. -->
+<jasperReport name="building_permit_report" language="java" pageWidth="595" pageHeight="842" columnWidth="523" leftMargin="36" rightMargin="36" topMargin="36" bottomMargin="36" uuid="2d8742e0-8cb6-48f4-915a-34c2ee8893d2">
+	<parameter name="APPLICATION_REFERENCE" class="java.lang.String"/>
+	<parameter name="CITIZEN_NAME" class="java.lang.String"/>
+	<parameter name="CITIZEN_EMAIL" class="java.lang.String"/>
+	<parameter name="MUNICIPALITY" class="java.lang.String"/>
+	<parameter name="LAND_ADDRESS" class="java.lang.String"/>
+	<parameter name="LAND_AREA" class="java.lang.String"/>
+	<parameter name="WORK_TYPE" class="java.lang.String"/>
+	<parameter name="PROJECT_DESCRIPTION" class="java.lang.String"/>
+	<parameter name="SUBMISSION_DATE" class="java.lang.String"/>
+	<parameter name="APPROVAL_DATE" class="java.lang.String"/>
+	<parameter name="STATUS" class="java.lang.String"/>
+	<parameter name="GENERATED_AT" class="java.lang.String"/>
+	<parameter name="LAND_AREA_DISPLAY" class="java.lang.String"/>
+	<parameter name="CREATED_AT_DISPLAY" class="java.lang.String"/>
+	<parameter name="APPROVED_AT_DISPLAY" class="java.lang.String"/>
+	<parameter name="GENERATED_AT_DISPLAY" class="java.lang.String"/>
+	<parameter name="DECISION_DISPLAY" class="java.lang.String"/>
+	<title height="205">
+		<element kind="rectangle" uuid="cdf6242b-210a-440f-b6ad-a301019f855e" x="0" y="0" width="72" height="72" forecolor="#777777"/>
+		<element kind="staticText" uuid="30619d1a-e0d8-47e5-9d57-91c0631a89ef" x="90" y="0" width="433" height="22" fontName="DejaVu Sans" fontSize="12.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[République Tunisienne]]></text>
+		</element>
+		<element kind="staticText" uuid="d0c15da5-ded5-4e9a-b70d-97f23da616c9" x="90" y="24" width="433" height="20" fontName="DejaVu Sans" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Ministère de l'Intérieur]]></text>
+		</element>
+		<element kind="textField" uuid="02a922db-2fd6-44cd-b987-b5e07521bba0" x="90" y="46" width="433" height="22" fontName="DejaVu Sans" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA["Municipalité de " + $P{MUNICIPALITY}]]></expression>
+		</element>
+		<element kind="line" uuid="8a7460ed-5226-429f-8c80-92c57b60ac62" x="0" y="88" width="523" height="1"/>
+		<element kind="staticText" uuid="9178732e-a90b-48fc-887a-6623c8986c65" x="0" y="105" width="523" height="34" fontName="DejaVu Sans" fontSize="22.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Permis de bâtir]]></text>
+		</element>
+		<element kind="staticText" uuid="abfb8e1f-1792-4632-82de-9681ce484c50" x="45" y="146" width="433" height="42" fontName="DejaVu Sans" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Le président de la municipalité délivre le présent permis après étude et approbation du dossier.]]></text>
+		</element>
+		<element kind="line" uuid="fabac911-586f-40ac-9cf3-7c92f83c1501" x="0" y="201" width="523" height="1"/>
+	</title>
+	<detail>
+		<band height="500">
+			<element kind="rectangle" uuid="cdd23b7f-2edb-40db-b5eb-a39732cb00b0" x="0" y="0" width="523" height="28" forecolor="#555555"/>
+			<element kind="staticText" uuid="5f0082e1-c72c-4211-a6db-c0c51d13bdaa" x="12" y="3" width="499" height="22" fontName="DejaVu Sans" fontSize="11.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[Informations de la demande]]></text>
+			</element>
+			<element kind="staticText" uuid="5e7b38bb-b5cf-4994-b22e-bd9cdcca38cf" x="10" y="42" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Référence de la demande]]></text>
+			</element>
+			<element kind="textField" uuid="250d881b-b7ea-434c-9c75-60317c909c20" x="210" y="42" width="303" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{APPLICATION_REFERENCE}]]></expression>
+			</element>
+			<element kind="staticText" uuid="e574372f-4c83-4f16-a0c0-a9a6e9079e87" x="10" y="72" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Citoyen]]></text>
+			</element>
+			<element kind="textField" uuid="c1425b69-55e7-4f5e-83ba-70c97600ea9e" x="210" y="72" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{CITIZEN_NAME}]]></expression>
+			</element>
+			<element kind="staticText" uuid="77247862-e2ea-42bd-9235-a0bc158503cd" x="10" y="102" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Adresse e-mail]]></text>
+			</element>
+			<element kind="textField" uuid="a26e127c-af76-477f-bec4-1f1cbbfd670e" x="210" y="102" width="303" height="22" fontName="DejaVu Sans" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$P{CITIZEN_EMAIL}]]></expression>
+			</element>
+			<element kind="staticText" uuid="3430a714-60f5-4de7-8c06-2ec945e5ed4a" x="10" y="132" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Municipalité]]></text>
+			</element>
+			<element kind="textField" uuid="de7ef406-efda-44d9-a3bd-16cde82996d2" x="210" y="132" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{MUNICIPALITY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="ff16a124-06ee-428e-a686-264de9421ae5" x="10" y="162" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Adresse du terrain]]></text>
+			</element>
+			<element kind="textField" uuid="7b0df1d0-1b62-4371-ac1a-72b141adc924" x="210" y="162" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{LAND_ADDRESS}]]></expression>
+			</element>
+			<element kind="staticText" uuid="34f3c6e7-d358-4631-af8d-80745861eb98" x="10" y="192" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Superficie du terrain]]></text>
+			</element>
+			<element kind="textField" uuid="36870b1f-d4f7-4e3b-9a27-6ae5fe1dd42e" x="210" y="192" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{LAND_AREA_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="0cc3346e-c813-47d7-908b-beea1c1b148c" x="10" y="222" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Type de travaux]]></text>
+			</element>
+			<element kind="textField" uuid="e8e689ff-e188-4e5e-969e-c06255143af1" x="210" y="222" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{WORK_TYPE}]]></expression>
+			</element>
+			<element kind="staticText" uuid="948dbf88-2cea-4d12-bdeb-816a62ef52fc" x="10" y="252" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Description du projet]]></text>
+			</element>
+			<element kind="textField" uuid="c36d7e05-0756-4308-b7eb-6d77f37e1071" x="210" y="252" width="303" height="54" fontName="DejaVu Sans" vTextAlign="Top" textAdjust="StretchHeight">
+				<expression><![CDATA[$P{PROJECT_DESCRIPTION}]]></expression>
+			</element>
+			<element kind="staticText" uuid="daa131b2-44ac-432b-ad9e-1e41090a6af5" x="10" y="320" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Date de création]]></text>
+			</element>
+			<element kind="textField" uuid="10646732-de82-4209-bafa-3610b9b276f5" x="210" y="320" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{CREATED_AT_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="b6a6bd44-e3a9-4ed2-b5d3-0d9e5960654f" x="10" y="350" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Date d'approbation]]></text>
+			</element>
+			<element kind="textField" uuid="9df85963-0875-4f36-a4de-f8d659e325d9" x="210" y="350" width="303" height="22" fontName="DejaVu Sans" vTextAlign="Middle">
+				<expression><![CDATA[$P{APPROVED_AT_DISPLAY}]]></expression>
+			</element>
+			<element kind="staticText" uuid="db649bca-b3c6-4402-a095-a3acaa976c75" x="10" y="380" width="185" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<text><![CDATA[Décision]]></text>
+			</element>
+			<element kind="textField" uuid="8fcb2a34-1378-4c4a-8c3f-d1f6c08c3f19" x="210" y="380" width="303" height="22" fontName="DejaVu Sans" bold="true" vTextAlign="Middle">
+				<expression><![CDATA[$P{DECISION_DISPLAY}]]></expression>
+			</element>
+			<element kind="line" uuid="0a24ed74-dd12-4b45-81c7-55ac35ff72b6" x="0" y="420" width="523" height="1"/>
+			<element kind="staticText" uuid="08026ca3-f322-4e43-bed4-2d33b9fca094" x="0" y="438" width="235" height="24" fontName="DejaVu Sans" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Cachet administratif]]></text>
+			</element>
+			<element kind="staticText" uuid="0475f85b-2c96-4f89-9085-4420665f7a7a" x="288" y="438" width="235" height="24" fontName="DejaVu Sans" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[Signature du secrétaire général]]></text>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="30">
+		<element kind="textField" uuid="a260c943-b71c-4f26-b41a-8ff48f2205ed" x="0" y="5" width="523" height="18" fontName="DejaVu Sans" fontSize="8.0" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA["Document généré automatiquement le " + $P{GENERATED_AT_DISPLAY}]]></expression>
+		</element>
+	</pageFooter>
+</jasperReport>

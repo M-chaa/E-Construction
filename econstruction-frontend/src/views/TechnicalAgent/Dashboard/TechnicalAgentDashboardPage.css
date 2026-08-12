@@ -1,0 +1,77 @@
+.technicalDashboard {
+  display: grid;
+  gap: 20px;
+}
+
+.technicalDashboard__hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-end;
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(245, 189, 24, 0.13), rgba(23, 23, 23, 0.94)),
+    var(--dark);
+}
+
+.technicalDashboard__hero span {
+  color: var(--yellow);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.technicalDashboard__hero h2 {
+  margin: 8px 0;
+  font-size: clamp(1.9rem, 3vw, 2.8rem);
+}
+
+.technicalDashboard__hero p,
+.technicalDashboard__error {
+  margin: 0;
+  color: var(--gray);
+}
+
+.technicalDashboard__hero a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+}
+
+.technicalDashboard__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.technicalDashboard__error {
+  padding: 16px;
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  border-radius: 6px;
+  background: rgba(255, 107, 107, 0.09);
+  color: #ffc4c4;
+}
+
+@media (max-width: 920px) {
+  .technicalDashboard__hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .technicalDashboard__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .technicalDashboard__stats {
+    grid-template-columns: 1fr;
+  }
+}

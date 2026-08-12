@@ -1,0 +1,151 @@
+.mesApplicationsPage {
+  display: grid;
+  gap: 20px;
+}
+
+.mesApplicationsPage__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-end;
+  padding: clamp(22px, 3vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(245, 189, 24, 0.12), rgba(23, 23, 23, 0.96)),
+    var(--dark);
+}
+
+.mesApplicationsPage__header span {
+  color: var(--yellow);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.mesApplicationsPage__header h2 {
+  margin: 8px 0;
+  font-size: clamp(1.9rem, 3vw, 2.8rem);
+}
+
+.mesApplicationsPage__header p {
+  margin: 0;
+  color: var(--gray);
+}
+
+.mesApplicationsPage__header a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+}
+
+.mesApplicationsPage__card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--dark);
+  box-shadow: var(--shadow);
+}
+
+.mesApplicationsPage__tableWrap {
+  overflow-x: auto;
+}
+
+.mesApplicationsPage table {
+  width: 100%;
+  min-width: 880px;
+  border-collapse: collapse;
+}
+
+.mesApplicationsPage th,
+.mesApplicationsPage td {
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+}
+
+.mesApplicationsPage th {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.mesApplicationsPage td span {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.mesApplicationsPage__badge--gris {
+  border: 1px solid rgba(166, 166, 166, 0.36);
+  background: rgba(166, 166, 166, 0.12);
+  color: #d9d9d9;
+}
+
+.mesApplicationsPage__badge--bleu {
+  border: 1px solid rgba(91, 156, 255, 0.38);
+  background: rgba(91, 156, 255, 0.14);
+  color: #b9d4ff;
+}
+
+.mesApplicationsPage__badge--orange {
+  border: 1px solid rgba(245, 189, 24, 0.42);
+  background: rgba(245, 189, 24, 0.12);
+  color: #ffe49a;
+}
+
+.mesApplicationsPage__badge--vert {
+  border: 1px solid rgba(82, 211, 126, 0.36);
+  background: rgba(82, 211, 126, 0.12);
+  color: #bdf5cf;
+}
+
+.mesApplicationsPage__badge--rouge {
+  border: 1px solid rgba(255, 107, 107, 0.38);
+  background: rgba(255, 107, 107, 0.12);
+  color: #ffc4c4;
+}
+
+.mesApplicationsPage__badge--violet {
+  border: 1px solid rgba(169, 124, 255, 0.38);
+  background: rgba(169, 124, 255, 0.12);
+  color: #dac8ff;
+}
+
+.mesApplicationsPage td a {
+  color: var(--yellow);
+  font-weight: 900;
+}
+
+.mesApplicationsPage__state,
+.mesApplicationsPage__error {
+  margin: 0;
+  padding: 22px;
+  color: var(--gray);
+}
+
+.mesApplicationsPage__error {
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  border-radius: 6px;
+  background: rgba(255, 107, 107, 0.09);
+  color: #ffc4c4;
+}
+
+@media (max-width: 760px) {
+  .mesApplicationsPage__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mesApplicationsPage__header a {
+    width: 100%;
+  }
+}

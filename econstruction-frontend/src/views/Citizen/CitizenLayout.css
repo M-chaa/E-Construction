@@ -1,0 +1,24 @@
+.citizenLayout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  min-height: 100vh;
+  background: var(--black);
+}
+
+.citizenLayout__content {
+  min-width: 0;
+}
+
+.citizenLayout__main {
+  padding: 32px;
+}
+
+@media (max-width: 860px) {
+  .citizenLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .citizenLayout__main {
+    padding: 22px;
+  }
+}

@@ -1,0 +1,21 @@
+.registerForm {
+  width: min(100%, 620px);
+}
+
+.registerForm__success {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(245, 189, 24, 0.36);
+  border-radius: 6px;
+  background: rgba(245, 189, 24, 0.1);
+  color: var(--success);
+}
+
+.registerForm select {
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #121212;
+  color: #fff;
+}

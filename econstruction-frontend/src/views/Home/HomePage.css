@@ -1,0 +1,76 @@
+.homePage {
+  position: relative;
+  min-height: 100vh;
+  background: var(--black);
+}
+
+.homePage__language {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 24px;
+  inset-inline-end: 24px;
+}
+
+.homePage__hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(28px, 7vw, 96px);
+  background:
+    linear-gradient(90deg, rgba(12, 12, 12, 0.22), rgba(12, 12, 12, 0.9)),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=80")
+      center / cover;
+}
+
+.homePage__content {
+  width: min(760px, 100%);
+  padding-bottom: 28px;
+}
+
+.homePage__content span {
+  color: var(--yellow);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.homePage__content h1 {
+  margin: 14px 0;
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 0.95;
+  letter-spacing: 0;
+}
+
+.homePage__content p {
+  max-width: 680px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.homePage__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.homePage__actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 6px;
+  font-weight: 900;
+}
+
+.homePage__actions a:first-child {
+  background: var(--yellow);
+  color: #111;
+}
+
+.homePage__actions a:last-child {
+  border: 1px solid rgba(245, 189, 24, 0.45);
+  color: var(--yellow);
+}

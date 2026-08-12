@@ -1,0 +1,26 @@
+.statCard {
+  min-height: 142px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--dark);
+  box-shadow: var(--shadow);
+}
+
+.statCard span {
+  color: var(--yellow);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.statCard strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 2rem;
+}
+
+.statCard p {
+  margin: 8px 0 0;
+  color: var(--gray);
+}

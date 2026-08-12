@@ -1,0 +1,35 @@
+target/
+uploads/
+*.log
+.env
+.mvn/wrapper/maven-wrapper.jar
+
+# Backend Spring Boot / Maven
+target/
+*.log
+.mvn/wrapper/maven-wrapper.jar
+
+# Runtime generated files
+uploads/
+output/
+tmp/
+
+# Environment / secrets
+.env
+.env.*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Frontend React
+node_modules/
+dist/
+
+# Local development tools
+.history/
+.pnpm-store/
+
+# OS
+.DS_Store
+Thumbs.db

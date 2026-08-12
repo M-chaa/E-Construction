@@ -1,0 +1,65 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 24px;
+  border-inline-end: 1px solid var(--line);
+  background: #111;
+}
+
+.sidebar__brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.sidebar__brand > span {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 950;
+}
+
+.sidebar__brand strong,
+.sidebar__brand small {
+  display: block;
+}
+
+.sidebar__brand small {
+  margin-top: 2px;
+  color: var(--gray);
+}
+
+.sidebar__nav {
+  display: grid;
+  gap: 8px;
+}
+
+.sidebar__nav a,
+.sidebar__nav span {
+  padding: 13px 14px;
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.sidebar__nav a:hover,
+.sidebar__nav a[aria-current="page"] {
+  background: rgba(245, 189, 24, 0.1);
+  color: var(--yellow);
+}
+
+.sidebar__nav span {
+  color: rgba(255, 255, 255, 0.42);
+}
+
+@media (max-width: 860px) {
+  .sidebar {
+    position: static;
+    height: auto;
+  }
+}

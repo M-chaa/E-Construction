@@ -1,0 +1,168 @@
+.detailsApplicationPage {
+  display: grid;
+  gap: 22px;
+}
+
+.detailsApplicationPage__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-end;
+  padding: clamp(24px, 4vw, 38px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(12, 12, 12, 0.2), rgba(12, 12, 12, 0.9)),
+    url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1500&q=80")
+      center / cover;
+}
+
+.detailsApplicationPage__header span,
+.detailsApplicationPage__grid article span {
+  color: var(--yellow);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.detailsApplicationPage__header h2 {
+  margin: 8px 0 10px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.detailsApplicationPage__header p {
+  max-width: 720px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.7;
+}
+
+.detailsApplicationPage__header a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+}
+
+.detailsApplicationPage__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.detailsApplicationPage__grid article,
+.detailsApplicationPage__documents,
+.detailsApplicationPage__report,
+.detailsApplicationPage__state,
+.detailsApplicationPage__error {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--dark);
+  box-shadow: var(--shadow);
+}
+
+.detailsApplicationPage__report {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.detailsApplicationPage__report h3 {
+  margin: 0 0 8px;
+}
+
+.detailsApplicationPage__report p {
+  margin: 0;
+  color: var(--gray);
+}
+
+.detailsApplicationPage__report button {
+  min-height: 46px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: #111;
+  font-weight: 900;
+}
+
+.detailsApplicationPage__reportActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.detailsApplicationPage__report .detailsApplicationPage__reportButton--secondary {
+  border: 1px solid var(--yellow);
+  background: transparent;
+  color: var(--yellow);
+}
+
+.detailsApplicationPage__report button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.detailsApplicationPage__grid article strong {
+  display: block;
+  margin-block-start: 8px;
+  line-height: 1.5;
+}
+
+.detailsApplicationPage__documents h3 {
+  margin: 0 0 14px;
+}
+
+.detailsApplicationPage__documents p {
+  color: var(--gray);
+}
+
+.detailsApplicationPage__documents article {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  text-align: start;
+}
+
+.detailsApplicationPage__documents span {
+  color: var(--yellow);
+}
+
+.detailsApplicationPage__error {
+  color: #ffc4c4;
+}
+
+@media (max-width: 900px) {
+  .detailsApplicationPage__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .detailsApplicationPage__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detailsApplicationPage__report {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .detailsApplicationPage__reportActions {
+    justify-content: stretch;
+    width: 100%;
+  }
+
+  .detailsApplicationPage__reportActions button {
+    flex: 1 1 180px;
+  }
+}
